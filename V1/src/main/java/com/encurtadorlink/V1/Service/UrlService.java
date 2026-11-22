@@ -28,26 +28,14 @@ public class UrlService {
 
 
     public String retornarUrl(ShortenUrlRequest shortenUrlRequest, HttpServletRequest servletRequest){
-        System.out.println("=== SHORTEN URL CHAMADO ===");
-        System.out.println("URL: " + shortenUrlRequest.url());
-
         String id;
-
         do{
             id = RandomStringUtils.randomAlphabetic(5,10);
         }while (url.existsById(id));
-
         var saved = url.save(new UrlEntity(id, shortenUrlRequest.url(), Instant.now().plus(1, ChronoUnit.HOURS)));
-
         var redirectUrl = servletRequest.getRequestURL().toString().replace("shorten-url",id);
-        System.out.println("SALVO: " + saved);
-        System.out.println("DB: " + mongoTemplate.getDb().getName());
-        System.out.println("CLUSTER: " + mongoTemplate.getMongoDatabaseFactory()
-                .getMongoDatabase().getName());
-        System.out.println("COUNT: " + mongoTemplate.getCollection("urls").countDocuments());
         return redirectUrl;
     }
-
 
     public
     HttpHeaders redirect(String id){
