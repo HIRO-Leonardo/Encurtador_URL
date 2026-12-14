@@ -21,7 +21,7 @@ return ResponseEntity.status(HttpStatus.BAD_REQUEST).build();
 
 **Objetivo:** a API não quebra com entrada ruim.
 
-- Validar a URL (só `http`/`https`, não vazia)
+- [X] Validar a URL (só `http`/`https`, não vazia)
 - [X] Tratar erros com respostas JSON claras (`@ControllerAdvice`)
 - [X] Devolver 404 quando o link não existe ou expirou
 
@@ -31,8 +31,8 @@ return ResponseEntity.status(HttpStatus.BAD_REQUEST).build();
 
 **Objetivo:** ter segurança para mexer no código.
 
-- Testes unitários do `UrlService` (JUnit 5 + Mockito)
-- Um teste de integração do fluxo: criar e redirecionar
+- [X] Testes unitários do `UrlService` (JUnit 5 + Mockito)
+- [] Um teste de integração do fluxo: criar e redirecionar
 
 **Pronto quando:** `mvn test` passa e você confia nele.
 

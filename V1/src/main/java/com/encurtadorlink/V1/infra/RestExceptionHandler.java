@@ -35,7 +35,7 @@ public class RestExceptionHandler {
        }
 
        Map<String,Object> stringObjectMap = new HashMap<>();
-       stringObjectMap.put("erros", stringObjectMap);
+       stringObjectMap.put("erros", messages);
 
         return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(stringObjectMap);
     }
