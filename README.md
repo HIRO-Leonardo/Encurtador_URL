@@ -132,9 +132,9 @@ src/main/java/com/encurtadorlink/V1/
 - [x] Criar e redirecionar links
 - [x] Expiração automática com TTL
 - [x] Separar a lógica em `UrlService`
-- [ ] Validação da URL (apenas `http` e `https`)
-- [ ] Tratamento de erros com respostas em JSON (400, 404, 500)
-- [ ] Testes unitários e de integração (JUnit 5 e Mockito)
+- [x] Validação da URL (apenas `http` e `https`)
+- [x] Tratamento de erros com respostas em JSON (400, 404, 500)
+- [x] Testes unitários e de integração (JUnit 5 e Mockito)
 - [ ] Analytics de cliques (total, por dia, navegadores e origens)
 - [ ] Docker Compose (aplicação e MongoDB)
 - [ ] Deploy
